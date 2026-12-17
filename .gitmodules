@@ -43,3 +43,6 @@
 [submodule "auerbach-scottish-book-84"]
 	path = convex-geometry/auerbach-scottish-book-84
 	url = https://github.com/LetianCheng-Math/auerbach-scottish-book-84.git
+[submodule "schreier-ulam-scottish-book-98"]
+	path = topology-and-dynamics/schreier-ulam-scottish-book-98
+	url = https://github.com/LetianCheng-Math/schreier-ulam-scottish-book-98.git
