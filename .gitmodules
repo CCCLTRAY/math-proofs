@@ -40,3 +40,6 @@
 [submodule "nevanlinna-two-values"]
 	path = complex-analysis/nevanlinna-two-values
 	url = https://github.com/LetianCheng-Math/nevanlinna-two-values.git
+[submodule "auerbach-scottish-book-84"]
+	path = convex-geometry/auerbach-scottish-book-84
+	url = https://github.com/LetianCheng-Math/auerbach-scottish-book-84.git
