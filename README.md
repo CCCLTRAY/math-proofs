@@ -47,7 +47,7 @@ Each project title opens its current repository. The folders above preserve the 
 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
-| [Auerbach’s plane sections problem](https://github.com/LetianCheng-Math/auerbach-scottish-book-84) | Proposed affirmative answer to Scottish Book Problem 84 on projectively equivalent plane sections, with a result for planar projections | [PDF](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/output/pdf/paper.pdf) · [Proof notes](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/NOTES.md) |
+| [Auerbach’s plane sections problem](https://github.com/LetianCheng-Math/auerbach-scottish-book-84) | Proposed affirmative answer to Scottish Book Problem 84 on projectively equivalent plane sections, with a result for planar projections | [PDF](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/output/pdf/paper.pdf) · [Proof notes](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/NOTES.md) · [Partial Lean formalization](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/LEAN.md) |
 
 ## Download the collection
 
