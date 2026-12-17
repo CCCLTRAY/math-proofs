@@ -55,3 +55,6 @@
 [submodule "borsuk-four-small-radius"]
 	path = convex-geometry/borsuk-four-small-radius
 	url = https://github.com/LetianCheng-Math/borsuk-four-small-radius.git
+[submodule "three-shifted-primes"]
+	path = number-theory/three-shifted-primes
+	url = https://github.com/LetianCheng-Math/three-shifted-primes.git
