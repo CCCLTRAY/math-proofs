@@ -35,6 +35,7 @@ Each project title opens its current repository. The folders above preserve the 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
 | [Growth of areally mean univalent functions](https://github.com/LetianCheng-Math/mean-univalent-growth) | Proposed sharp growth bound for Hayman–Lingham 6.24 and counterexample to the integral comparison asked about by Baernstein | [PDF](https://github.com/LetianCheng-Math/mean-univalent-growth/blob/main/output/pdf/paper.pdf) · [Arithmetic checks](https://github.com/LetianCheng-Math/mean-univalent-growth/blob/main/check.py) |
+| [Nevanlinna’s two-value problem](https://github.com/LetianCheng-Math/nevanlinna-two-values) | Proposed sharp two-value and deficiency bounds near each positive integer, with prescribed lower and upper orders | [PDF](https://github.com/LetianCheng-Math/nevanlinna-two-values/blob/main/output/pdf/nevanlinna.pdf) · [Exact checks](https://github.com/LetianCheng-Math/nevanlinna-two-values/blob/main/exact_checks.py) |
 
 ## Harmonic analysis
 

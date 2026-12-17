@@ -37,3 +37,6 @@
 [submodule "delsarte-two-radius"]
 	path = harmonic-analysis/delsarte-two-radius
 	url = https://github.com/LetianCheng-Math/delsarte-two-radius.git
+[submodule "nevanlinna-two-values"]
+	path = complex-analysis/nevanlinna-two-values
+	url = https://github.com/LetianCheng-Math/nevanlinna-two-values.git
