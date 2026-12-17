@@ -31,3 +31,6 @@
 [submodule "1-nearly-independent-tree-conjecture-lean"]
 	path = algebra-and-combinatorics/1-nearly-independent-tree-conjecture-lean
 	url = https://github.com/LetianCheng-Math/1-nearly-independent-tree-conjecture-lean.git
+[submodule "mean-univalent-growth"]
+	path = complex-analysis/mean-univalent-growth
+	url = https://github.com/LetianCheng-Math/mean-univalent-growth.git
