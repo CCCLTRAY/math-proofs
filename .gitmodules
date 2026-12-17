@@ -49,3 +49,6 @@
 [submodule "ulam-scottish-book-166"]
 	path = topology-and-dynamics/ulam-scottish-book-166
 	url = https://github.com/LetianCheng-Math/ulam-scottish-book-166.git
+[submodule "ward-scottish-book-156"]
+	path = topology-and-dynamics/ward-scottish-book-156
+	url = https://github.com/LetianCheng-Math/ward-scottish-book-156.git
