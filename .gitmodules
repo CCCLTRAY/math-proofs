@@ -1,33 +1,33 @@
 [submodule "cilleruelo-granville-conjecture-10-lean"]
 	path = number-theory/cilleruelo-granville-conjecture-10-lean
-	url = https://github.com/CCCLTRAY/cilleruelo-granville-conjecture-10-lean.git
+	url = https://github.com/LetianCheng-Math/cilleruelo-granville-conjecture-10-lean.git
 [submodule "squares-in-progressions-lean"]
 	path = number-theory/squares-in-progressions-lean
-	url = https://github.com/CCCLTRAY/squares-in-progressions-lean.git
+	url = https://github.com/LetianCheng-Math/squares-in-progressions-lean.git
 [submodule "erdos-squarefree-lean"]
 	path = number-theory/erdos-squarefree-lean
-	url = https://github.com/CCCLTRAY/erdos-squarefree-lean.git
+	url = https://github.com/LetianCheng-Math/erdos-squarefree-lean.git
 [submodule "highly-abundant-numbers"]
 	path = number-theory/highly-abundant-numbers
-	url = https://github.com/CCCLTRAY/highly-abundant-numbers.git
+	url = https://github.com/LetianCheng-Math/highly-abundant-numbers.git
 [submodule "zagier-dilogarithm"]
 	path = number-theory/zagier-dilogarithm
-	url = https://github.com/CCCLTRAY/zagier-dilogarithm.git
+	url = https://github.com/LetianCheng-Math/zagier-dilogarithm.git
 [submodule "scott-styer-prime-bases"]
 	path = diophantine-equations/scott-styer-prime-bases
-	url = https://github.com/CCCLTRAY/scott-styer-prime-bases.git
+	url = https://github.com/LetianCheng-Math/scott-styer-prime-bases.git
 [submodule "fermat-quadratic-fields"]
 	path = diophantine-equations/fermat-quadratic-fields
-	url = https://github.com/CCCLTRAY/fermat-quadratic-fields.git
+	url = https://github.com/LetianCheng-Math/fermat-quadratic-fields.git
 [submodule "jesmanowicz-lean"]
 	path = diophantine-equations/jesmanowicz-lean
-	url = https://github.com/CCCLTRAY/jesmanowicz-lean.git
+	url = https://github.com/LetianCheng-Math/jesmanowicz-lean.git
 [submodule "schlickewei-viola"]
 	path = algebra-and-combinatorics/schlickewei-viola
-	url = https://github.com/CCCLTRAY/schlickewei-viola.git
+	url = https://github.com/LetianCheng-Math/schlickewei-viola.git
 [submodule "quiver-plucker-lean"]
 	path = algebra-and-combinatorics/quiver-plucker-lean
-	url = https://github.com/CCCLTRAY/quiver-plucker-lean.git
+	url = https://github.com/LetianCheng-Math/quiver-plucker-lean.git
 [submodule "1-nearly-independent-tree-conjecture-lean"]
 	path = algebra-and-combinatorics/1-nearly-independent-tree-conjecture-lean
-	url = https://github.com/CCCLTRAY/1-nearly-independent-tree-conjecture-lean.git
+	url = https://github.com/LetianCheng-Math/1-nearly-independent-tree-conjecture-lean.git
