@@ -1,6 +1,6 @@
 # Mathematical proofs and research notes
 
-**Letian Cheng** · [Number theory](#number-theory) · [Diophantine equations](#diophantine-equations) · [Algebra and combinatorics](#algebra-and-combinatorics) · [Complex analysis](#complex-analysis) · [Harmonic analysis](#harmonic-analysis) · [Convex geometry](#convex-geometry)
+**Letian Cheng** · [Number theory](#number-theory) · [Diophantine equations](#diophantine-equations) · [Algebra and combinatorics](#algebra-and-combinatorics) · [Complex analysis](#complex-analysis) · [Harmonic analysis](#harmonic-analysis) · [Convex geometry](#convex-geometry) · [Topology and dynamics](#topology-and-dynamics)
 
 Each project title opens its current repository. The folders above preserve the revisions collected here. Each repository documents its assumptions and the scope of its verification.
 
@@ -48,6 +48,12 @@ Each project title opens its current repository. The folders above preserve the 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
 | [Auerbach’s plane sections problem](https://github.com/LetianCheng-Math/auerbach-scottish-book-84) | Proposed affirmative answer to Scottish Book Problem 84 on projectively equivalent plane sections, with a result for planar projections | [PDF](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/output/pdf/paper.pdf) · [Proof notes](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/NOTES.md) · [Partial Lean formalization](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/LEAN.md) |
+
+## Topology and dynamics
+
+| Project | Focus | Read or verify |
+| --- | --- | --- |
+| [Schreier and Ulam on smooth generators](https://github.com/LetianCheng-Math/schreier-ulam-scottish-book-98) | Proposed solution to the first question of Scottish Book Problem 98. Two smooth maps suffice for uniform approximation on every closed ball | [PDF](https://github.com/LetianCheng-Math/schreier-ulam-scottish-book-98/blob/main/output/pdf/paper.pdf) · [Sources and search record](https://github.com/LetianCheng-Math/schreier-ulam-scottish-book-98/tree/main/literature) |
 
 ## Download the collection
 
