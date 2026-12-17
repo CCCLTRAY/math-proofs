@@ -1,6 +1,6 @@
 # Mathematical proofs and research notes
 
-**Letian Cheng** · [Number theory](#number-theory) · [Diophantine equations](#diophantine-equations) · [Algebra and combinatorics](#algebra-and-combinatorics) · [Complex analysis](#complex-analysis)
+**Letian Cheng** · [Number theory](#number-theory) · [Diophantine equations](#diophantine-equations) · [Algebra and combinatorics](#algebra-and-combinatorics) · [Complex analysis](#complex-analysis) · [Harmonic analysis](#harmonic-analysis)
 
 Each project title opens its current repository. The folders above preserve the revisions collected here. Each repository documents its assumptions and the scope of its verification.
 
@@ -35,6 +35,12 @@ Each project title opens its current repository. The folders above preserve the 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
 | [Growth of areally mean univalent functions](https://github.com/LetianCheng-Math/mean-univalent-growth) | Proposed sharp growth bound for Hayman–Lingham 6.24 and counterexample to the integral comparison asked about by Baernstein | [PDF](https://github.com/LetianCheng-Math/mean-univalent-growth/blob/main/output/pdf/paper.pdf) · [Arithmetic checks](https://github.com/LetianCheng-Math/mean-univalent-growth/blob/main/check.py) |
+
+## Harmonic analysis
+
+| Project | Focus | Read or verify |
+| --- | --- | --- |
+| [Delsarte’s two-radius theorem](https://github.com/LetianCheng-Math/delsarte-two-radius) | Proposed removal of exceptional ratios for spherical means in dimensions ≥ 4 and ball means in dimensions ≥ 2 | [PDF](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/paper.pdf) · [Exact checks](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/verify.py) |
 
 ## Download the collection
 

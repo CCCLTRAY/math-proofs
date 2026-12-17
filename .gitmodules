@@ -34,3 +34,6 @@
 [submodule "mean-univalent-growth"]
 	path = complex-analysis/mean-univalent-growth
 	url = https://github.com/LetianCheng-Math/mean-univalent-growth.git
+[submodule "delsarte-two-radius"]
+	path = harmonic-analysis/delsarte-two-radius
+	url = https://github.com/LetianCheng-Math/delsarte-two-radius.git
