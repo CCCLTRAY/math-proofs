@@ -20,7 +20,7 @@ Each project title opens its current repository. The folders above preserve the 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
 | [Scott–Styer for prime bases](https://github.com/LetianCheng-Math/scott-styer-prime-bases) | Conditional classification of the six exceptional triples | [PDF](https://github.com/LetianCheng-Math/scott-styer-prime-bases/blob/main/prime-bases.pdf) · [Checks](https://github.com/LetianCheng-Math/scott-styer-prime-bases/blob/main/check.py) |
-| [Fermat’s equation over quadratic fields](https://github.com/LetianCheng-Math/fermat-quadratic-fields) | Conditional classification for exponents at least four | [PDF](https://github.com/LetianCheng-Math/fermat-quadratic-fields/blob/main/QuadraticFermat.pdf) · [Audit](https://github.com/LetianCheng-Math/fermat-quadratic-fields/blob/main/audit.py) |
+| [Fermat’s equation over quadratic fields](https://github.com/LetianCheng-Math/fermat-quadratic-fields) | Proposed classification for exponents ≥ 4 via a spectral inequality proved in Lean | [PDF](https://github.com/LetianCheng-Math/fermat-quadratic-fields/blob/main/QuadraticFermat.pdf) · [Checks](https://github.com/LetianCheng-Math/fermat-quadratic-fields#reproduction) · [Lean input](https://github.com/LetianCheng-Math/fermat-quadratic-fields#external-theorem) |
 | [Jeśmanowicz’s conjecture](https://github.com/LetianCheng-Math/jesmanowicz-lean) | Lean reduction for Pythagorean triples under three explicit hypotheses | [Lean](https://github.com/LetianCheng-Math/jesmanowicz-lean/blob/main/JesAudit.lean) · [Checks](https://github.com/LetianCheng-Math/jesmanowicz-lean/blob/main/recheck.sh) |
 
 ## Algebra and combinatorics
