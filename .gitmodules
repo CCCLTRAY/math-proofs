@@ -58,3 +58,6 @@
 [submodule "three-shifted-primes"]
 	path = number-theory/three-shifted-primes
 	url = https://github.com/LetianCheng-Math/three-shifted-primes.git
+[submodule "erdos-katai-divisor-iterations"]
+	path = number-theory/erdos-katai-divisor-iterations
+	url = https://github.com/LetianCheng-Math/erdos-katai-divisor-iterations.git
