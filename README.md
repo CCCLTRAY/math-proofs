@@ -54,6 +54,7 @@ Each project title opens its current repository. The folders above preserve the 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
 | [Schreier and Ulam on smooth generators](https://github.com/LetianCheng-Math/schreier-ulam-scottish-book-98) | Proposed solution to the first question of Scottish Book Problem 98. Two smooth maps suffice for uniform approximation on every closed ball | [PDF](https://github.com/LetianCheng-Math/schreier-ulam-scottish-book-98/blob/main/output/pdf/paper.pdf) · [Sources and search record](https://github.com/LetianCheng-Math/schreier-ulam-scottish-book-98/tree/main/literature) |
+| [Ulam’s problem on function stabilizers](https://github.com/LetianCheng-Math/ulam-scottish-book-166) | Proposed solution to Scottish Book Problem 166. A single function distinguishes a connected positive-dimensional manifold from every other connected manifold up to homeomorphism | [PDF](https://github.com/LetianCheng-Math/ulam-scottish-book-166/blob/main/paper.pdf) · [Proof notes](https://github.com/LetianCheng-Math/ulam-scottish-book-166/blob/main/NOTES.md) |
 
 ## Download the collection
 

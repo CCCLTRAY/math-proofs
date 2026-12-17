@@ -46,3 +46,6 @@
 [submodule "schreier-ulam-scottish-book-98"]
 	path = topology-and-dynamics/schreier-ulam-scottish-book-98
 	url = https://github.com/LetianCheng-Math/schreier-ulam-scottish-book-98.git
+[submodule "ulam-scottish-book-166"]
+	path = topology-and-dynamics/ulam-scottish-book-166
+	url = https://github.com/LetianCheng-Math/ulam-scottish-book-166.git
