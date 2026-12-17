@@ -52,3 +52,6 @@
 [submodule "ward-scottish-book-156"]
 	path = topology-and-dynamics/ward-scottish-book-156
 	url = https://github.com/LetianCheng-Math/ward-scottish-book-156.git
+[submodule "borsuk-four-small-radius"]
+	path = convex-geometry/borsuk-four-small-radius
+	url = https://github.com/LetianCheng-Math/borsuk-four-small-radius.git
