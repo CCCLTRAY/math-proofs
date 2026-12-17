@@ -41,7 +41,7 @@ Each project title opens its current repository. The folders above preserve the 
 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
-| [Delsarte’s two-radius theorem](https://github.com/LetianCheng-Math/delsarte-two-radius) | Proposed removal of exceptional ratios for spherical means in dimensions ≥ 4 and ball means in dimensions ≥ 2 | [PDF](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/paper.pdf) · [Exact checks](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/verify.py) |
+| [Delsarte’s two-radius theorem](https://github.com/LetianCheng-Math/delsarte-two-radius) | Proposed removal of exceptional ratios for spherical and ball means in every dimension ≥ 2, with a sharp threshold for equal-modulus multipliers | [PDF](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/paper.pdf) · [Exact checks](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/verify.py) |
 
 ## Download the collection
 
