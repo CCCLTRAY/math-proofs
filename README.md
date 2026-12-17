@@ -47,6 +47,7 @@ Each project title opens its current repository. The folders above preserve the 
 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
+| [Borsuk partitions in four dimensions](https://github.com/LetianCheng-Math/borsuk-four-small-radius) | Partial result. Five parts for squared circumradius at most 0.30936 times squared diameter, and a limitation of the three-phase argument | [PDF](https://github.com/LetianCheng-Math/borsuk-four-small-radius/blob/main/output/pdf/paper.pdf) · [Verifier](https://github.com/LetianCheng-Math/borsuk-four-small-radius/blob/main/verify.cpp) · [Nine-point example](https://github.com/LetianCheng-Math/borsuk-four-small-radius/blob/main/obstruction.py) |
 | [Auerbach’s plane sections problem](https://github.com/LetianCheng-Math/auerbach-scottish-book-84) | Lean proof of Scottish Book Problem 84 on projectively equivalent plane sections, with a theorem for orthogonal projections | [PDF](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/output/pdf/paper.pdf) · [Proof notes](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/NOTES.md) · [Lean proof](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/Auerbach/Ambient.lean) · [Verification guide](https://github.com/LetianCheng-Math/auerbach-scottish-book-84/blob/main/LEAN.md) |
 
 ## Topology and dynamics
