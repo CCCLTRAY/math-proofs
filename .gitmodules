@@ -61,3 +61,6 @@
 [submodule "erdos-katai-divisor-iterations"]
 	path = number-theory/erdos-katai-divisor-iterations
 	url = https://github.com/LetianCheng-Math/erdos-katai-divisor-iterations.git
+[submodule "bellman-shapiro-iterates"]
+	path = number-theory/bellman-shapiro-iterates
+	url = https://github.com/LetianCheng-Math/bellman-shapiro-iterates.git
