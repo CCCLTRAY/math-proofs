@@ -70,3 +70,9 @@
 [submodule "banach-scottish-book-45"]
 	path = topology-and-dynamics/banach-scottish-book-45
 	url = https://github.com/LetianCheng-Math/banach-scottish-book-45.git
+[submodule "chebyshev-banach"]
+	path = functional-analysis/chebyshev-banach
+	url = https://github.com/LetianCheng-Math/chebyshev-banach.git
+[submodule "korevaar-laurent-powers"]
+	path = complex-analysis/korevaar-laurent-powers
+	url = https://github.com/LetianCheng-Math/korevaar-laurent-powers.git

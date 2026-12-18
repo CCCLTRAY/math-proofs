@@ -1,6 +1,6 @@
 # Mathematical proofs and research notes
 
-**Letian Cheng** · [Number theory](#number-theory) · [Diophantine equations](#diophantine-equations) · [Algebra and combinatorics](#algebra-and-combinatorics) · [Complex analysis](#complex-analysis) · [Harmonic analysis](#harmonic-analysis) · [Convex geometry](#convex-geometry) · [Topology and dynamics](#topology-and-dynamics)
+**Letian Cheng** · [Number theory](#number-theory) · [Diophantine equations](#diophantine-equations) · [Algebra and combinatorics](#algebra-and-combinatorics) · [Complex analysis](#complex-analysis) · [Harmonic analysis](#harmonic-analysis) · [Functional analysis](#functional-analysis) · [Convex geometry](#convex-geometry) · [Topology and dynamics](#topology-and-dynamics)
 
 Each project title opens its current repository. The folders above preserve the revisions collected here. Each repository documents its assumptions and the scope of its verification.
 
@@ -37,6 +37,7 @@ Each project title opens its current repository. The folders above preserve the 
 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
+| [Korevaar’s Laurent power problem](https://github.com/LetianCheng-Math/korevaar-laurent-powers) | Proposed solution of Hayman–Lingham 7.18. A weighted length criterion for infinite omissions on Jordan curves and an exact maximum in the finite case | [PDF](https://github.com/LetianCheng-Math/korevaar-laurent-powers/blob/main/output/pdf/paper.pdf) · [Proof audit](https://github.com/LetianCheng-Math/korevaar-laurent-powers/blob/main/AUDIT.md) · [Checks](https://github.com/LetianCheng-Math/korevaar-laurent-powers/blob/main/check.py) |
 | [Growth of areally mean univalent functions](https://github.com/LetianCheng-Math/mean-univalent-growth) | Proposed sharp growth bound for Hayman–Lingham 6.24 and counterexample to the integral comparison asked about by Baernstein | [PDF](https://github.com/LetianCheng-Math/mean-univalent-growth/blob/main/output/pdf/paper.pdf) · [Arithmetic checks](https://github.com/LetianCheng-Math/mean-univalent-growth/blob/main/check.py) |
 | [Nevanlinna’s two-value problem](https://github.com/LetianCheng-Math/nevanlinna-two-values) | Proposed sharp two-value and deficiency bounds near each positive integer, with prescribed lower and upper orders | [PDF](https://github.com/LetianCheng-Math/nevanlinna-two-values/blob/main/output/pdf/nevanlinna.pdf) · [Exact checks](https://github.com/LetianCheng-Math/nevanlinna-two-values/blob/main/exact_checks.py) |
 
@@ -45,6 +46,12 @@ Each project title opens its current repository. The folders above preserve the 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
 | [Delsarte’s two-radius theorem](https://github.com/LetianCheng-Math/delsarte-two-radius) | Proposed removal of exceptional ratios for spherical and ball means in every dimension ≥ 2, with a sharp threshold for equal-modulus multipliers | [PDF](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/paper.pdf) · [Exact checks](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/verify.py) |
+
+## Functional analysis
+
+| Project | Focus | Read or verify |
+| --- | --- | --- |
+| [Chebyshev sets in Banach spaces](https://github.com/LetianCheng-Math/chebyshev-banach) | Proposed construction in every infinite-dimensional reflexive strictly convex real Banach space and a classification of spaces where Chebyshev sets coincide with nonempty closed convex sets | [PDF](https://github.com/LetianCheng-Math/chebyshev-banach/blob/main/output/pdf/paper.pdf) · [Proof audit](https://github.com/LetianCheng-Math/chebyshev-banach/blob/main/AUDIT.md) · [Checks](https://github.com/LetianCheng-Math/chebyshev-banach/blob/main/check.py) |
 
 ## Convex geometry
 
