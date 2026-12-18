@@ -64,3 +64,6 @@
 [submodule "bellman-shapiro-iterates"]
 	path = number-theory/bellman-shapiro-iterates
 	url = https://github.com/LetianCheng-Math/bellman-shapiro-iterates.git
+[submodule "ulam-scottish-book-165"]
+	path = topology-and-dynamics/ulam-scottish-book-165
+	url = https://github.com/LetianCheng-Math/ulam-scottish-book-165.git
