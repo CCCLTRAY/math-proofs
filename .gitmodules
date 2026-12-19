@@ -88,3 +88,6 @@
 [submodule "steinhaus-scottish-book-162"]
 	path = harmonic-analysis/steinhaus-scottish-book-162
 	url = https://github.com/LetianCheng-Math/steinhaus-scottish-book-162.git
+[submodule "steinhaus-plane"]
+	path = harmonic-analysis/steinhaus-plane
+	url = https://github.com/LetianCheng-Math/steinhaus-plane.git
