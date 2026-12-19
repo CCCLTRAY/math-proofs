@@ -82,3 +82,6 @@
 [submodule "ruziewicz-scottish-book-58b"]
 	path = topology-and-dynamics/ruziewicz-scottish-book-58b
 	url = https://github.com/LetianCheng-Math/ruziewicz-scottish-book-58b.git
+[submodule "choquet-new-scottish-book-4"]
+	path = topology-and-dynamics/choquet-new-scottish-book-4
+	url = https://github.com/LetianCheng-Math/choquet-new-scottish-book-4.git
