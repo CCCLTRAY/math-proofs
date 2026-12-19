@@ -76,3 +76,6 @@
 [submodule "korevaar-laurent-powers"]
 	path = complex-analysis/korevaar-laurent-powers
 	url = https://github.com/LetianCheng-Math/korevaar-laurent-powers.git
+[submodule "fermant-scottish-book-189"]
+	path = complex-analysis/fermant-scottish-book-189
+	url = https://github.com/LetianCheng-Math/fermant-scottish-book-189.git
