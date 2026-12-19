@@ -46,6 +46,7 @@ Each project title opens its current repository. The folders above preserve the 
 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
+| [Steinhaus’s second question on periodic functions](https://github.com/LetianCheng-Math/steinhaus-scottish-book-162) | A three-valued counterexample to Scottish Book Problem 162 in Lean. The paper classifies the possible cluster sets and gives trigonometric polynomials with prescribed upper and lower limits | [PDF](https://github.com/LetianCheng-Math/steinhaus-scottish-book-162/blob/main/paper.pdf) · [Lean proof](https://github.com/LetianCheng-Math/steinhaus-scottish-book-162/blob/main/Steinhaus162.lean) · [Sources and scope](https://github.com/LetianCheng-Math/steinhaus-scottish-book-162/blob/main/NOTES.md) |
 | [Delsarte’s two-radius theorem](https://github.com/LetianCheng-Math/delsarte-two-radius) | Proposed removal of exceptional ratios for spherical and ball means in every dimension ≥ 2, with a sharp threshold for equal-modulus multipliers | [PDF](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/paper.pdf) · [Exact checks](https://github.com/LetianCheng-Math/delsarte-two-radius/blob/main/verify.py) |
 
 ## Functional analysis
