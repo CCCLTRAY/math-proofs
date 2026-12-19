@@ -79,3 +79,6 @@
 [submodule "fermant-scottish-book-189"]
 	path = complex-analysis/fermant-scottish-book-189
 	url = https://github.com/LetianCheng-Math/fermant-scottish-book-189.git
+[submodule "ruziewicz-scottish-book-58b"]
+	path = topology-and-dynamics/ruziewicz-scottish-book-58b
+	url = https://github.com/LetianCheng-Math/ruziewicz-scottish-book-58b.git
