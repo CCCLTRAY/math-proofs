@@ -91,3 +91,6 @@
 [submodule "steinhaus-plane"]
 	path = harmonic-analysis/steinhaus-plane
 	url = https://github.com/LetianCheng-Math/steinhaus-plane.git
+[submodule "gross-inverse-stars"]
+	path = complex-analysis/gross-inverse-stars
+	url = https://github.com/LetianCheng-Math/gross-inverse-stars.git
