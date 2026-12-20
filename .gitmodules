@@ -97,3 +97,6 @@
 [submodule "planar-tilings"]
 	path = harmonic-analysis/planar-tilings
 	url = https://github.com/LetianCheng-Math/planar-tilings.git
+[submodule "soria-maximal"]
+	path = harmonic-analysis/soria-maximal
+	url = https://github.com/LetianCheng-Math/soria-maximal.git
