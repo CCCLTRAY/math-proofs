@@ -94,3 +94,6 @@
 [submodule "gross-inverse-stars"]
 	path = complex-analysis/gross-inverse-stars
 	url = https://github.com/LetianCheng-Math/gross-inverse-stars.git
+[submodule "planar-tilings"]
+	path = harmonic-analysis/planar-tilings
+	url = https://github.com/LetianCheng-Math/planar-tilings.git
