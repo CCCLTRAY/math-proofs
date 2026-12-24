@@ -100,3 +100,6 @@
 [submodule "soria-maximal"]
 	path = harmonic-analysis/soria-maximal
 	url = https://github.com/LetianCheng-Math/soria-maximal.git
+[submodule "equichordal-rigidity"]
+	path = convex-geometry/equichordal-rigidity
+	url = https://github.com/LetianCheng-Math/equichordal-rigidity.git
