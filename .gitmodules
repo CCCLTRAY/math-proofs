@@ -103,3 +103,6 @@
 [submodule "equichordal-rigidity"]
 	path = convex-geometry/equichordal-rigidity
 	url = https://github.com/LetianCheng-Math/equichordal-rigidity.git
+[submodule "harmonic-squares"]
+	path = convex-geometry/harmonic-squares
+	url = https://github.com/LetianCheng-Math/harmonic-squares.git
