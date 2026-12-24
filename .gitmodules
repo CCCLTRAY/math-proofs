@@ -109,3 +109,6 @@
 [submodule "harmonic-coefficient-differences"]
 	path = complex-analysis/harmonic-coefficient-differences
 	url = https://github.com/LetianCheng-Math/harmonic-coefficient-differences.git
+[submodule "integer-hyperplanes"]
+	path = convex-geometry/integer-hyperplanes
+	url = https://github.com/LetianCheng-Math/integer-hyperplanes.git
