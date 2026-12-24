@@ -112,3 +112,6 @@
 [submodule "integer-hyperplanes"]
 	path = convex-geometry/integer-hyperplanes
 	url = https://github.com/LetianCheng-Math/integer-hyperplanes.git
+[submodule "bohr-order-functions"]
+	path = number-theory/bohr-order-functions
+	url = https://github.com/LetianCheng-Math/bohr-order-functions.git
