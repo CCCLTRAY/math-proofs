@@ -133,3 +133,6 @@
 [submodule "loewner-exterior-positivity"]
 	path = harmonic-analysis/loewner-exterior-positivity
 	url = https://github.com/LetianCheng-Math/loewner-exterior-positivity.git
+[submodule "baernstein-factorization"]
+	path = complex-analysis/baernstein-factorization
+	url = https://github.com/LetianCheng-Math/baernstein-factorization.git
