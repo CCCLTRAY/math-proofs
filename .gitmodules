@@ -115,3 +115,6 @@
 [submodule "bohr-order-functions"]
 	path = number-theory/bohr-order-functions
 	url = https://github.com/LetianCheng-Math/bohr-order-functions.git
+[submodule "fitzgerald-coefficient-inequality"]
+	path = complex-analysis/fitzgerald-coefficient-inequality
+	url = https://github.com/LetianCheng-Math/fitzgerald-coefficient-inequality.git
