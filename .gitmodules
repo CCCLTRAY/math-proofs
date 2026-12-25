@@ -118,3 +118,9 @@
 [submodule "fitzgerald-coefficient-inequality"]
 	path = complex-analysis/fitzgerald-coefficient-inequality
 	url = https://github.com/LetianCheng-Math/fitzgerald-coefficient-inequality.git
+[submodule "flanders-norm"]
+	path = algebra-and-combinatorics/flanders-norm
+	url = https://github.com/LetianCheng-Math/flanders-norm.git
+[submodule "steinberg-projections"]
+	path = functional-analysis/steinberg-projections
+	url = https://github.com/LetianCheng-Math/steinberg-projections.git

@@ -30,6 +30,7 @@ Each project title opens its current repository. The folders above preserve the 
 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
+| [Flanders on field norms](https://github.com/LetianCheng-Math/flanders-norm) | Lean counterexample to the 1953 conjecture and a proposed classification by finite-image characters | [PDF](https://github.com/LetianCheng-Math/flanders-norm/blob/main/output/pdf/paper.pdf) · [Lean](https://github.com/LetianCheng-Math/flanders-norm/blob/main/Flanders.lean) · [Review](https://github.com/LetianCheng-Math/flanders-norm/blob/main/AUDIT.md) |
 | [Schlickewei–Viola](https://github.com/LetianCheng-Math/schlickewei-viola) | A proposed degree-nine counterexample using generalized Vandermonde determinants | [PDF](https://github.com/LetianCheng-Math/schlickewei-viola/blob/main/paper.pdf) · [Checks](https://github.com/LetianCheng-Math/schlickewei-viola/blob/main/verify.py) |
 | [Dynkin quiver Grassmannians](https://github.com/LetianCheng-Math/quiver-plucker-lean) | Plücker sections and a partial Lean formalization | [PDF](https://github.com/LetianCheng-Math/quiver-plucker-lean/blob/main/Quiver.pdf) · [Lean](https://github.com/LetianCheng-Math/quiver-plucker-lean/blob/main/Sections.lean) |
 | [One induced edge in a tree](https://github.com/LetianCheng-Math/1-nearly-independent-tree-conjecture-lean) | Mean size of 1-nearly independent sets in trees | [Lean](https://github.com/LetianCheng-Math/1-nearly-independent-tree-conjecture-lean/blob/main/Tree.lean) |
@@ -60,6 +61,7 @@ Each project title opens its current repository. The folders above preserve the 
 
 | Project | Focus | Read or verify |
 | --- | --- | --- |
+| [Steinberg on orthogonal projections](https://github.com/LetianCheng-Math/steinberg-projections) | Proposed proof of the 1956 conjecture for arbitrary Hilbert spaces using countable graph components | [PDF](https://github.com/LetianCheng-Math/steinberg-projections/blob/main/output/pdf/paper.pdf) · [Checks](https://github.com/LetianCheng-Math/steinberg-projections/blob/main/verify.py) · [Review](https://github.com/LetianCheng-Math/steinberg-projections/blob/main/AUDIT.md) |
 | [Chebyshev sets in Banach spaces](https://github.com/LetianCheng-Math/chebyshev-banach) | Proposed construction in every infinite-dimensional reflexive strictly convex real Banach space and a classification of spaces where Chebyshev sets coincide with nonempty closed convex sets | [PDF](https://github.com/LetianCheng-Math/chebyshev-banach/blob/main/output/pdf/paper.pdf) · [Proof audit](https://github.com/LetianCheng-Math/chebyshev-banach/blob/main/AUDIT.md) · [Checks](https://github.com/LetianCheng-Math/chebyshev-banach/blob/main/check.py) |
 
 ## Convex geometry
