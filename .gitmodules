@@ -124,3 +124,6 @@
 [submodule "steinberg-projections"]
 	path = functional-analysis/steinberg-projections
 	url = https://github.com/LetianCheng-Math/steinberg-projections.git
+[submodule "styer-wright-valence"]
+	path = complex-analysis/styer-wright-valence
+	url = https://github.com/LetianCheng-Math/styer-wright-valence.git
