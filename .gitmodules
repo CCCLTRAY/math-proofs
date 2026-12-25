@@ -127,3 +127,6 @@
 [submodule "styer-wright-valence"]
 	path = complex-analysis/styer-wright-valence
 	url = https://github.com/LetianCheng-Math/styer-wright-valence.git
+[submodule "pommerenke-starlike-boundary"]
+	path = complex-analysis/pommerenke-starlike-boundary
+	url = https://github.com/LetianCheng-Math/pommerenke-starlike-boundary.git
